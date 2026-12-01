@@ -1,0 +1,142 @@
+@import '../styles/tutorial-shared.css';
+
+.table-tutorial {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* --- Preview panel --- */
+.tt-preview {
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 1.5rem;
+  background: #fafafa;
+  min-height: 320px;
+  overflow-x: auto;
+}
+
+/* Fake div "table" for step 1 */
+.tt-div-table {
+  font-size: 0.85rem;
+}
+
+.tt-div-row {
+  display: flex;
+  border-bottom: 1px solid #ddd;
+}
+
+.tt-div-row:last-child {
+  border-bottom: none;
+}
+
+.tt-div-cell {
+  flex: 1;
+  padding: 0.5rem 0.6rem;
+}
+
+.tt-div-header {
+  font-weight: 700;
+  background: #eee;
+}
+
+/* Real table styles */
+.tt-preview table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+.tt-preview th,
+.tt-preview td {
+  padding: 0.55rem 0.7rem;
+  border: 1px solid #d0d0d0;
+  text-align: left;
+}
+
+.tt-preview th {
+  background: #1a1a2e;
+  color: #fff;
+  font-weight: 600;
+}
+
+.tt-preview thead th {
+  background: #1a1a2e;
+  color: #fff;
+}
+
+.tt-preview tbody tr:nth-child(even) {
+  background: #f4f6f8;
+}
+
+.tt-preview tbody tr:hover {
+  background: #e8f0fe;
+}
+
+.tt-preview caption {
+  caption-side: top;
+  text-align: left;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 0 0 0.6rem;
+  color: #333;
+}
+
+/* Step 1: div soup highlight */
+.tt-step1 .tt-div-cell {
+  color: #666;
+}
+
+.tt-step1 .tt-div-header .tt-div-cell {
+  color: #333;
+}
+
+/* Step 4+: scope highlight on focus */
+.tt-preview th[scope] {
+  position: relative;
+}
+
+/* Step 5: complex headers */
+.tt-preview th[colspan] {
+  text-align: center;
+  background: #0f0f23;
+}
+
+/* Screen reader demo box */
+.tt-sr-demo {
+  margin-top: 1rem;
+  background: #1e1e1e;
+  color: #4ec9b0;
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  font-family: 'SF Mono', 'Fira Code', 'Consolas', monospace;
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+.tt-sr-demo .sr-label {
+  color: #9cdcfe;
+}
+
+.tt-sr-demo .sr-value {
+  color: #ce9178;
+}
+
+.tt-sr-demo .sr-bad {
+  color: #e74c3c;
+}
+
+.tt-sr-demo .sr-good {
+  color: #4ec9b0;
+}
+
+/* Info callout */
+.tt-info {
+  border: 2px dashed #66aaff;
+  border-radius: 6px;
+  padding: 0.6rem 0.8rem;
+  margin-top: 0.75rem;
+  font-size: 0.8rem;
+  color: #0066cc;
+  background: #eef5ff;
+  line-height: 1.5;
+}

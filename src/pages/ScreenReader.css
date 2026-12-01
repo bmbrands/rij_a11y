@@ -1,0 +1,124 @@
+.sr-page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.sr-page h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.sr-intro {
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+.sr-intro kbd {
+  background: #eee;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 0.15em 0.4em;
+  font-size: 0.9em;
+  font-family: inherit;
+}
+
+/* Version blocks */
+.sr-version {
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2.5rem;
+  background: #fff;
+  border: 1px solid #ddd;
+}
+
+/* Hero */
+.sr-hero {
+  margin-bottom: 1.5rem;
+}
+
+.sr-hero img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+/* Card row */
+.sr-card-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.sr-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.sr-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+.sr-card p {
+  margin: 0.5rem 0 0;
+  line-height: 1.6;
+}
+
+/* Fake button (div) */
+.sr-fake-btn {
+  display: inline-block;
+  background: #0066cc;
+  color: #fff;
+  padding: 0.7rem 1.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+/* Real button */
+.sr-real-btn {
+  display: inline-block;
+  background: #0066cc;
+  color: #fff;
+  padding: 0.7rem 1.8rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.sr-real-btn:focus {
+  outline: 3px solid #0066cc;
+  outline-offset: 2px;
+}
+
+/* Links */
+.sr-version a {
+  color: #0066cc;
+}
+
+@media (max-width: 600px) {
+  .sr-page {
+    padding: 1rem;
+  }
+  .sr-version {
+    padding: 1.5rem 1rem;
+  }
+  .sr-hero img {
+    max-height: 180px;
+  }
+}

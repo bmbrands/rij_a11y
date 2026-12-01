@@ -1,0 +1,15 @@
+/* Bad: alles in een vaste breedte wrapper — breekt op mobiel */
+.responsiveness-bad .fixed-width-wrapper {
+  width: 960px;
+  min-width: 960px;
+}
+
+/* Overschrijf responsieve grid naar vaste 4 kolommen */
+.responsiveness-bad .responsive-grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+/* Overschrijf form-row zodat die niet stacked op mobiel */
+.responsiveness-bad .form-row {
+  grid-template-columns: 1fr 1fr;
+}

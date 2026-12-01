@@ -1,0 +1,103 @@
+@import '../styles/tutorial-shared.css';
+
+.headings-tutorial {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* --- Preview panel --- */
+.ht-preview {
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  background: #fff;
+  min-height: 320px;
+  overflow: hidden;
+}
+
+.ht-page {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: #333;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+/* --- Shared heading classes (used on both divs and real headings) --- */
+.ht-page .h1 {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #fff;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.ht-page .h2 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin: 0 0 0.5rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 2px solid #0066cc;
+}
+
+.ht-page .h3 {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #444;
+  margin: 0.8rem 0 0.3rem;
+}
+
+/* --- Header bar --- */
+.ht-header-bar {
+  background: #1a1a2e;
+  padding: 1rem 1.2rem;
+}
+
+/* --- Body with sidebar layout --- */
+.ht-body {
+  display: grid;
+  grid-template-columns: 1fr 200px;
+  gap: 1.2rem;
+  padding: 1rem 1.2rem;
+}
+
+.ht-main-area {
+  min-width: 0;
+}
+
+.ht-main-area > div + div,
+.ht-main-area > section + section {
+  margin-top: 1.2rem;
+}
+
+/* --- Sidebar --- */
+.ht-sidebar-area {
+  background: #f0f4ff;
+  border-radius: 8px;
+  padding: 0.8rem;
+  align-self: start;
+}
+
+.ht-sidebar-area .h2 {
+  border-bottom-color: #4d94ff;
+}
+
+/* --- Paragraph text --- */
+.ht-paragraph {
+  margin: 0.3rem 0 0;
+  color: #555;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+/* Override default margins on semantic <p> so it matches div.ht-paragraph */
+.ht-page p.ht-paragraph {
+  margin: 0.3rem 0 0;
+}
+
+/* --- Code panel (reuses ft-code from FormTutorial) --- */
+
+@media (max-width: 768px) {
+  .ht-body {
+    grid-template-columns: 1fr;
+  }
+}

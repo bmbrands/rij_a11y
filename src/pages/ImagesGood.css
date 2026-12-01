@@ -1,0 +1,50 @@
+.images-good figure {
+  margin: 1.5rem 0;
+}
+
+.images-good .good-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+}
+
+.images-good figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #555;
+  max-width: 600px;
+  line-height: 1.5;
+}
+
+.images-good .decorative-example {
+  margin: 1rem 0;
+}
+
+.images-good .decorative-img {
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.images-good .linked-img {
+  transition: opacity 0.2s, box-shadow 0.2s;
+}
+
+.images-good a:hover .linked-img {
+  opacity: 0.9;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+.images-good a:focus {
+  outline: 3px solid #0066cc;
+  outline-offset: 4px;
+  border-radius: 8px;
+}
+
+.images-good .good-svg {
+  margin: 1rem 0;
+}

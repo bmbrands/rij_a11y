@@ -1,0 +1,157 @@
+.keyboard-good .button-group {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin: 1rem 0;
+}
+
+.kb-btn {
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  border: 2px solid #333;
+  border-radius: 6px;
+  cursor: pointer;
+  background: white;
+  transition: all 0.15s;
+}
+
+.kb-btn:focus {
+  outline: 3px solid #0066cc;
+  outline-offset: 2px;
+}
+
+.kb-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.kb-btn.primary {
+  background: #0066cc;
+  color: white;
+  border-color: #0066cc;
+}
+
+.kb-btn.secondary {
+  background: #f5f5f5;
+  color: #333;
+}
+
+.kb-btn.danger {
+  background: #cc0000;
+  color: white;
+  border-color: #cc0000;
+}
+
+.dropdown-container {
+  position: relative;
+  display: inline-block;
+  margin: 1rem 0;
+}
+
+.dropdown-list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  border: 2px solid #333;
+  border-radius: 6px;
+  list-style: none;
+  padding: 0.25rem 0;
+  margin: 0.25rem 0 0;
+  min-width: 200px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 10;
+}
+
+.dropdown-list li {
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+.dropdown-list li:focus {
+  outline: 2px solid #0066cc;
+  outline-offset: -2px;
+  background: #e6f0ff;
+}
+
+.dropdown-list li:hover {
+  background: #f0f0f0;
+}
+
+.dropdown-list li.selected {
+  background: #0066cc;
+  color: white;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-dialog {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  max-width: 400px;
+  width: 90%;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.modal-dialog:focus {
+  outline: 3px solid #0066cc;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.kb-form {
+  max-width: 400px;
+  margin: 1rem 0;
+}
+
+.kb-form .form-group {
+  margin-bottom: 1rem;
+}
+
+.kb-form label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+}
+
+.kb-form input,
+.kb-form select {
+  width: 100%;
+  padding: 0.5rem;
+  font-size: 1rem;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.kb-form input:focus,
+.kb-form select:focus {
+  outline: 3px solid #0066cc;
+  outline-offset: 1px;
+  border-color: #0066cc;
+}
+
+kbd {
+  background: #f4f4f4;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  padding: 0.1rem 0.4rem;
+  font-family: monospace;
+  font-size: 0.9em;
+}

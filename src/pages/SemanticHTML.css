@@ -1,0 +1,74 @@
+.semantic-page {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.semantic-page h1 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.code-editor {
+  background: #1e1e2e;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.2);
+}
+
+.editor-bar {
+  background: #313244;
+  padding: 0.6rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.editor-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.editor-dot.red { background: #f38ba8; }
+.editor-dot.yellow { background: #f9e2af; }
+.editor-dot.green { background: #a6e3a1; }
+
+.editor-filename {
+  margin-left: 0.75rem;
+  color: #a6adc8;
+  font-size: 0.85rem;
+  font-family: 'SF Mono', 'Fira Code', 'Consolas', monospace;
+}
+
+.editor-code {
+  padding: 1.5rem;
+  margin: 0;
+  font-family: 'SF Mono', 'Fira Code', 'Consolas', monospace;
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: #cdd6f4;
+  overflow-x: auto;
+}
+
+.line-num {
+  color: #585b70;
+  user-select: none;
+  margin-right: 1.5rem;
+  display: inline-block;
+  width: 2ch;
+  text-align: right;
+}
+
+.tag {
+  color: #89b4fa;
+}
+
+.attr {
+  color: #f9e2af;
+}
+
+.text {
+  color: #a6e3a1;
+}

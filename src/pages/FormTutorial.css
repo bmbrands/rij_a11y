@@ -1,0 +1,381 @@
+.form-tutorial {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.ft-slide {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+}
+
+.ft-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.ft-header .ft-counter {
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 0.25rem;
+}
+
+.ft-header h2 {
+  margin: 0 0 0.4rem;
+  font-size: 1.5rem;
+}
+
+.ft-header p {
+  color: #555;
+  margin: 0;
+  font-size: 1rem;
+}
+
+.ft-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin: 1.5rem 0;
+}
+
+.ft-col {
+  position: relative;
+}
+
+.ft-col-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #888;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+/* --- Live form preview --- */
+.ft-form-preview {
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 1.5rem;
+  background: #fafafa;
+  min-height: 320px;
+}
+
+.ft-form-preview .form-group {
+  margin-bottom: 1rem;
+}
+
+.ft-form-preview label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.ft-form-preview input,
+.ft-form-preview select,
+.ft-form-preview textarea {
+  width: 100%;
+  padding: 0.5rem 0.6rem;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.ft-form-preview textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+.ft-form-preview .ft-submit {
+  padding: 0.6rem 1.4rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 0.5rem;
+  background: #0066cc;
+  color: #fff;
+}
+
+.ft-form-preview .ft-submit:focus {
+  outline: 3px solid #66aaff;
+  outline-offset: 2px;
+}
+
+/* Step-specific form styles */
+
+/* Step 1: no labels, no focus */
+.ft-step1 input,
+.ft-step1 textarea {
+  outline: none;
+}
+
+.ft-step1 .ft-submit {
+  outline: none;
+}
+
+.ft-step1 .ft-no-label {
+  font-size: 0.8rem;
+  color: #aaa;
+  margin-bottom: 0.3rem;
+}
+
+/* Step 2: labels added */
+.ft-step2 input,
+.ft-step2 textarea {
+  outline: none;
+}
+
+/* Step 3: focus rings */
+.ft-step3 input:focus,
+.ft-step3 textarea:focus,
+.ft-step3 select:focus {
+  outline: 3px solid #66aaff;
+  outline-offset: 1px;
+  border-color: #0066cc;
+}
+
+/* Step 4: required + hints */
+.ft-step4 input:focus,
+.ft-step4 textarea:focus {
+  outline: 3px solid #66aaff;
+  outline-offset: 1px;
+  border-color: #0066cc;
+}
+
+.ft-step4 .required-star {
+  color: #e74c3c;
+  margin-left: 2px;
+}
+
+.ft-step4 .field-hint {
+  font-size: 0.8rem;
+  color: #666;
+  margin-top: 0.2rem;
+}
+
+/* Step 5: validation feedback */
+.ft-step5 input:focus,
+.ft-step5 textarea:focus {
+  outline: 3px solid #66aaff;
+  outline-offset: 1px;
+  border-color: #0066cc;
+}
+
+.ft-step5 .required-star {
+  color: #e74c3c;
+  margin-left: 2px;
+}
+
+.ft-step5 .field-hint {
+  font-size: 0.8rem;
+  color: #666;
+  margin-top: 0.2rem;
+}
+
+.ft-step5 .error-field input {
+  border-color: #e74c3c;
+}
+
+.ft-step5 .error-msg {
+  color: #e74c3c;
+  font-size: 0.85rem;
+  margin-top: 0.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.ft-step5 .success-field input {
+  border-color: #2ecc71;
+}
+
+.ft-step5 .success-msg {
+  color: #2ecc71;
+  font-size: 0.85rem;
+  margin-top: 0.25rem;
+}
+
+/* Step 6: fieldset */
+.ft-step6 input:focus,
+.ft-step6 textarea:focus {
+  outline: 3px solid #66aaff;
+  outline-offset: 1px;
+  border-color: #0066cc;
+}
+
+.ft-step6 .required-star {
+  color: #e74c3c;
+  margin-left: 2px;
+}
+
+.ft-step6 .field-hint {
+  font-size: 0.8rem;
+  color: #666;
+  margin-top: 0.2rem;
+}
+
+.ft-step6 .error-field input {
+  border-color: #e74c3c;
+}
+
+.ft-step6 .error-msg {
+  color: #e74c3c;
+  font-size: 0.85rem;
+  margin-top: 0.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.ft-step6 .success-field input {
+  border-color: #2ecc71;
+}
+
+.ft-step6 .success-msg {
+  color: #2ecc71;
+  font-size: 0.85rem;
+  margin-top: 0.25rem;
+}
+
+.ft-step6 fieldset {
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  padding: 1rem;
+  margin: 0 0 1rem;
+}
+
+.ft-step6 legend {
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 0 0.4rem;
+}
+
+/* --- Code panel --- */
+.ft-code {
+  background: #1e1e1e;
+  border-radius: 10px;
+  padding: 1.25rem;
+  min-height: 320px;
+  overflow-x: auto;
+  overflow-y: auto;
+  max-height: 480px;
+}
+
+.ft-code pre {
+  margin: 0;
+  font-family: 'SF Mono', 'Fira Code', 'Consolas', monospace;
+  font-size: 0.8rem;
+  line-height: 1.6;
+  color: #d4d4d4;
+  white-space: pre;
+}
+
+.ft-code .code-tag {
+  color: #569cd6;
+}
+
+.ft-code .code-attr {
+  color: #9cdcfe;
+}
+
+.ft-code .code-value {
+  color: #ce9178;
+}
+
+.ft-code .code-text {
+  color: #d4d4d4;
+}
+
+.ft-code .code-comment {
+  color: #6a9955;
+  font-style: italic;
+}
+
+.ft-code .code-new {
+  background: rgba(46, 204, 113, 0.15);
+  display: inline;
+  border-radius: 2px;
+}
+
+.ft-code .code-removed {
+  background: rgba(231, 76, 60, 0.15);
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* --- Step indicator --- */
+.ft-steps-bar {
+  display: flex;
+  justify-content: center;
+  gap: 0.35rem;
+  margin: 1.5rem 0 0;
+  flex-wrap: wrap;
+}
+
+.ft-step-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid #ccc;
+  background: #fff;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: #666;
+}
+
+.ft-step-btn.active {
+  border-color: #0066cc;
+  background: #0066cc;
+  color: #fff;
+}
+
+.ft-step-btn.done {
+  border-color: #2ecc71;
+  color: #2ecc71;
+}
+
+.ft-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.ft-nav button {
+  padding: 0.5rem 1.3rem;
+  border: 2px solid #0066cc;
+  background: #0066cc;
+  color: #fff;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s, opacity 0.2s;
+}
+
+.ft-nav button:hover:not(:disabled) {
+  background: #0052a3;
+}
+
+.ft-nav button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .ft-columns {
+    grid-template-columns: 1fr;
+  }
+  .ft-code {
+    max-height: 300px;
+  }
+}

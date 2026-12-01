@@ -1,0 +1,119 @@
+.color-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.color-page h1 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.color-btn-row {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.color-toggle-btn {
+  display: inline-block;
+  background: #0066cc;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.4rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.color-toggle-btn:focus {
+  outline: 3px solid #0066cc;
+  outline-offset: 2px;
+}
+
+.server-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+}
+
+.server-table th,
+.server-table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border: 1px solid #ddd;
+}
+
+.server-table th {
+  background: #f5f5f5;
+  font-weight: 700;
+}
+
+.server-table tr:nth-child(even) {
+  background: #fafafa;
+}
+
+/* Status met kleur */
+.status-running {
+  background: #22c55e;
+  color: #fff;
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.status-warning {
+  background: #f59e0b;
+  color: #fff;
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.status-error {
+  background: #ef4444;
+  color: #fff;
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+/* Alert notificatie */
+.color-alert {
+  background: #f59e0b;
+  color: #15803d;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+/* Status zonder kleur */
+.no-color .status-running,
+.no-color .status-warning,
+.no-color .status-error {
+  background: #999;
+  color: #fff;
+}
+
+.no-color .color-alert {
+  background: #b0b0b0;
+  color: #a0a0a0;
+}
+
+/* Reboot: zwartwit maar met goede toegankelijkheid */
+.rebooted .status-running,
+.rebooted .status-warning,
+.rebooted .status-error {
+  background: #999;
+  color: #fff;
+}
+
+.rebooted .color-alert {
+  background: #b0b0b0;
+  color: #1a1a1a;
+}

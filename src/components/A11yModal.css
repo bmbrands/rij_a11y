@@ -1,0 +1,91 @@
+.a11y-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.a11y-modal {
+  background: #fff;
+  border-radius: 16px;
+  max-width: 560px;
+  width: 100%;
+  text-align: center;
+  padding: 2.5rem 2rem 2rem;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+  animation: slideUp 0.4s ease;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.a11y-modal-icons {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  line-height: 1;
+}
+
+.a11y-modal h2 {
+  font-size: 1.4rem;
+  color: #c0392b;
+  margin: 0 0 1.5rem;
+  line-height: 1.4;
+}
+
+.a11y-modal-confirm {
+  display: inline-block;
+  background: #c0392b;
+  color: #fff;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.85rem 2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-bottom: 1.5rem;
+}
+
+.a11y-modal-confirm:hover {
+  background: #a93226;
+}
+
+.a11y-modal-confirm:focus {
+  outline: 3px solid #c0392b;
+  outline-offset: 3px;
+}
+
+.a11y-modal-stat {
+  background: #f8f0e3;
+  border-left: 4px solid #e67e22;
+  border-radius: 0 8px 8px 0;
+  padding: 1rem 1.2rem;
+  font-size: 0.95rem;
+  color: #5a3e1b;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.a11y-modal-stat strong {
+  color: #c0392b;
+}
+
+.a11y-modal-stat a {
+  color: #0066cc;
+  font-size: 0.85rem;
+}

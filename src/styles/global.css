@@ -1,0 +1,304 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #2d2d2d;
+  background: #fafafa;
+}
+
+a {
+  color: #0066cc;
+}
+
+a:focus {
+  outline: 3px solid #0066cc;
+  outline-offset: 2px;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Main content */
+.nav-pills {
+  display: flex;
+  gap: 0.5rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.pill {
+  padding: 0.6rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: 2px solid #ccc;
+  border-radius: 30px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.15s;
+  font-family: inherit;
+}
+
+.pill:hover {
+  border-color: #888;
+  background: #f5f5f5;
+}
+
+.pill:focus {
+  outline: 3px solid #0066cc;
+  outline-offset: 2px;
+}
+
+.pill.active.good-pill {
+  background: #d4edda;
+  border-color: #28a745;
+  color: #155724;
+}
+
+.pill.active.bad-pill {
+  background: #f8d7da;
+  border-color: #dc3545;
+  color: #721c24;
+}
+
+/* Main content */
+.main-content {
+  flex: 1;
+  padding: 2rem;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.page h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: #1a1a1a;
+}
+
+.page h2 {
+  font-size: 1.5rem;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  color: #1a1a2e;
+}
+
+.page h3 {
+  font-size: 1.2rem;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Labels */
+.example-label {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+.good-label {
+  background: #d4edda;
+  color: #155724;
+}
+
+.bad-label {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+/* Explanation box */
+.explanation-box {
+  margin-top: 3rem;
+  padding: 1.5rem;
+  background: #f0f4ff;
+  border: 1px solid #b3d1ff;
+  border-radius: 12px;
+  border-left: 4px solid #0066cc;
+}
+
+.explanation-box h2 {
+  margin-top: 0;
+  color: #0066cc;
+  font-size: 1.3rem;
+}
+
+.explanation-box ul {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+.explanation-box li {
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+
+.explanation-box code {
+  background: #e0ecff;
+  padding: 0.1rem 0.4rem;
+  border-radius: 3px;
+  font-size: 0.9em;
+}
+
+/* Home page topic grid */
+.intro {
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin-bottom: 2rem;
+}
+
+.topic-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.topic-card {
+  display: block;
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+  text-decoration: none;
+  color: inherit;
+}
+
+.topic-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.topic-card:focus {
+  outline: 3px solid #0066cc;
+  outline-offset: 2px;
+}
+
+.topic-card h2 {
+  margin-top: 0;
+  font-size: 1.3rem;
+}
+
+/* Screen reader bad example styles */
+.fake-link {
+  color: #0066cc;
+  cursor: pointer;
+  margin-right: 1rem;
+}
+
+.fake-button {
+  display: inline-block;
+  background: #0066cc;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 0.5rem;
+}
+
+.fake-card {
+  border: 1px solid #e0e0e0;
+  padding: 1rem;
+  margin: 1rem 0;
+  border-radius: 8px;
+}
+
+.fake-section {
+  margin: 1.5rem 0;
+}
+
+.fake-table {
+  margin: 1rem 0;
+}
+
+.fake-row {
+  display: flex;
+  gap: 2rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.fake-row span {
+  flex: 1;
+}
+
+/* Form styles */
+.form-group {
+  margin-bottom: 0.75rem;
+}
+
+.hint-text {
+  font-size: 0.85rem;
+  color: #666;
+  display: block;
+  margin-top: 0.25rem;
+}
+
+/* Table styles (screen reader good) */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 600px;
+  margin: 1rem 0;
+}
+
+th, td {
+  padding: 0.6rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+thead th {
+  background: #f5f5f5;
+  font-weight: 600;
+}
+
+caption {
+  text-align: left;
+  font-style: italic;
+  color: #666;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+/* Form inputs general */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select,
+textarea {
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+fieldset {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+legend {
+  font-weight: 600;
+  padding: 0 0.5rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .main-content {
+    padding: 1rem;
+  }
+
+  .page h1 {
+    font-size: 1.5rem;
+  }
+}

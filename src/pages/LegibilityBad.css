@@ -1,0 +1,381 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script&family=Creepster&display=swap');
+
+.legibility-bad {
+  position: relative;
+}
+
+.legibility-bad .bad-article {
+  width: 100%;
+}
+
+.legibility-bad .bad-title {
+  font-family: 'Creepster', cursive;
+  font-size: 2.5rem;
+  text-align: center;
+  color: #ff00ff;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  letter-spacing: 5px;
+}
+
+.legibility-bad .bad-meta {
+  text-align: center;
+  font-family: 'Dancing Script', cursive;
+  font-size: 0.8rem;
+  color: #ccc;
+  margin-bottom: 1rem;
+}
+
+.legibility-bad .bad-heading {
+  font-family: 'Creepster', cursive;
+  font-size: 1.4rem;
+  color: #ff6600;
+  text-transform: uppercase;
+  margin-top: 1rem;
+  margin-bottom: 0.3rem;
+}
+
+.legibility-bad .blink {
+  animation: blink-animation 0.7s steps(2, start) infinite;
+}
+
+@keyframes blink-animation {
+  to {
+    visibility: hidden;
+  }
+}
+
+.legibility-bad .marquee-text {
+  display: inline-block;
+  animation: marquee 8s linear infinite;
+  white-space: nowrap;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.legibility-bad .bad-intro {
+  font-family: 'Dancing Script', cursive;
+  font-size: 1.1rem;
+  text-align: center;
+  line-height: 1.1;
+  color: #555;
+}
+
+.legibility-bad .bad-decorative-font {
+  font-family: 'Dancing Script', cursive;
+  font-size: 1rem;
+  line-height: 1.2;
+}
+
+.legibility-bad .bad-full-width {
+  width: 100%;
+  font-size: 0.95rem;
+  line-height: 1.1;
+}
+
+.legibility-bad .bad-cramped {
+  line-height: 1.0;
+  font-size: 0.95rem;
+  letter-spacing: -0.5px;
+}
+
+.legibility-bad .bad-centered {
+  text-align: center;
+  font-size: 1rem;
+  line-height: 1.2;
+  max-width: 100%;
+}
+
+.legibility-bad .bad-low-contrast {
+  color: #c0c0c0;
+  background: #f0f0f0;
+  padding: 1rem;
+  font-size: 0.9rem;
+  line-height: 1.2;
+}
+
+.legibility-bad .bad-justified {
+  text-align: justify;
+}
+
+.legibility-bad .bad-tiny {
+  font-size: 11px;
+  line-height: 1.1;
+}
+
+/* --- Side banner ads (skyscrapers) --- */
+.bad-side-ad {
+  position: fixed;
+  top: 0;
+  width: calc((100vw - 1200px) / 2);
+  min-width: 120px;
+  height: 100vh;
+  z-index: 50;
+  overflow: hidden;
+}
+
+.bad-side-ad-left {
+  left: 0;
+}
+
+.bad-side-ad-right {
+  right: 0;
+}
+
+.bad-side-ad-inner {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Casino side banner */
+.bad-side-casino {
+  background: linear-gradient(180deg, #0a0020, #1a0040, #330066, #1a0040, #0a0020);
+  border-right: 2px solid #ffd700;
+}
+
+.bad-side-ad-right .bad-side-casino,
+.bad-side-ad-right .bad-side-slots {
+  border-right: none;
+  border-left: 2px solid #ff00ff;
+}
+
+.bad-side-casino-content,
+.bad-side-slots-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 0.5rem;
+  text-align: center;
+  gap: 0.6rem;
+}
+
+.bad-side-flash {
+  font-family: 'Creepster', cursive;
+  font-size: 1.3rem;
+  color: #ffd700;
+  text-shadow: 0 0 12px rgba(255, 215, 0, 0.8), 0 0 24px rgba(255, 215, 0, 0.4);
+  animation: side-pulse 1.5s ease-in-out infinite;
+  letter-spacing: 2px;
+}
+
+@keyframes side-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.7; transform: scale(1.08); }
+}
+
+.bad-side-amount {
+  font-size: 2rem;
+  font-weight: 900;
+  color: #fff;
+  text-shadow: 0 0 16px rgba(255, 255, 255, 0.6);
+  line-height: 1;
+}
+
+.bad-side-sub {
+  font-size: 0.7rem;
+  color: #ccc;
+  font-weight: 600;
+}
+
+.bad-side-bonus {
+  font-size: 0.65rem;
+  color: #ff00ff;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-shadow: 0 0 8px rgba(255, 0, 255, 0.5);
+  animation: blink-animation 1s steps(2, start) infinite;
+  padding: 0.2rem 0.4rem;
+  border: 1px solid #ff00ff;
+  border-radius: 3px;
+}
+
+.bad-side-cta {
+  background: linear-gradient(135deg, #ff0000, #cc0000);
+  color: #fff;
+  font-weight: 800;
+  font-size: 0.75rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  box-shadow: 0 0 12px rgba(255, 0, 0, 0.5);
+  animation: cta-glow 2s ease-in-out infinite;
+}
+
+@keyframes cta-glow {
+  0%, 100% { box-shadow: 0 0 8px rgba(255, 0, 0, 0.4); }
+  50% { box-shadow: 0 0 20px rgba(255, 0, 0, 0.8), 0 0 40px rgba(255, 0, 0, 0.3); }
+}
+
+.bad-side-small {
+  font-size: 0.5rem;
+  color: #666;
+  margin-top: 0.5rem;
+}
+
+/* Slots side banner */
+.bad-side-slots {
+  background: linear-gradient(180deg, #001a00, #003300, #006600, #003300, #001a00);
+  border-left: 2px solid #00ff88;
+}
+
+.bad-side-slots-icons {
+  font-size: 1.8rem;
+  animation: slots-spin 3s ease-in-out infinite;
+}
+
+@keyframes slots-spin {
+  0%, 80%, 100% { transform: translateY(0); }
+  10% { transform: translateY(-10px); }
+  20% { transform: translateY(0); }
+}
+
+.bad-side-slots-content .bad-side-flash {
+  color: #00ff88;
+  text-shadow: 0 0 12px rgba(0, 255, 136, 0.8), 0 0 24px rgba(0, 255, 136, 0.4);
+}
+
+.bad-side-slots-content .bad-side-amount {
+  color: #00ff88;
+  text-shadow: 0 0 16px rgba(0, 255, 136, 0.6);
+}
+
+.bad-side-slots-content .bad-side-bonus {
+  color: #ffd700;
+  border-color: #ffd700;
+  text-shadow: 0 0 8px rgba(255, 215, 0, 0.5);
+}
+
+/* --- Top banner ad --- */
+.bad-top-banner {
+  border: 2px solid #ffd700;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+  overflow: hidden;
+  animation: banner-shake 0.3s ease-in-out infinite, banner-scale 1.5s ease-in-out infinite;
+  transform-origin: center;
+}
+
+@keyframes banner-shake {
+  0%, 100% { transform: translateX(0) rotate(0deg); }
+  25% { transform: translateX(-4px) rotate(-0.5deg); }
+  50% { transform: translateX(4px) rotate(0.5deg); }
+  75% { transform: translateX(-2px) rotate(-0.3deg); }
+}
+
+@keyframes banner-scale {
+  0%, 100% { scale: 1; }
+  50% { scale: 1.03; }
+}
+
+.bad-top-banner-content {
+  background: linear-gradient(90deg, #1a0033, #330066, #1a0033);
+  color: #ffd700;
+  text-shadow: 0 0 8px rgba(255, 215, 0, 0.5);
+  padding: 0.6rem 1rem;
+  font-weight: 700;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.bad-top-cta {
+  background: #ff0000;
+  color: #fff;
+  padding: 0.25rem 0.8rem;
+  border-radius: 3px;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 800;
+  animation: cta-glow 2s ease-in-out infinite;
+}
+
+/* --- Inline ad slots --- */
+.legibility-bad .bad-ad {
+  border: 2px solid #ff6600;
+  border-radius: 4px;
+  margin: 1.2rem 0;
+  overflow: hidden;
+}
+
+.legibility-bad .bad-ad-label {
+  background: #ff6600;
+  color: #fff;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  padding: 0.15rem 0.5rem;
+  text-transform: uppercase;
+}
+
+.legibility-bad .bad-ad-content {
+  padding: 0.8rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.legibility-bad .bad-ad-casino {
+  background: linear-gradient(135deg, #1a0033, #330066);
+  color: #ffd700;
+  text-shadow: 0 0 8px rgba(255, 215, 0, 0.5);
+}
+
+.legibility-bad .bad-ad-crypto {
+  background: linear-gradient(135deg, #003300, #006600);
+  color: #00ff88;
+  text-shadow: 0 0 6px rgba(0, 255, 136, 0.4);
+}
+
+.legibility-bad .bad-ad-loan {
+  background: linear-gradient(135deg, #330000, #660000);
+  color: #ff6666;
+  text-shadow: 0 0 6px rgba(255, 102, 102, 0.4);
+}
+
+.legibility-bad .bad-ad-flash {
+  display: block;
+  font-size: 1.1rem;
+  animation: blink-animation 0.7s steps(2, start) infinite;
+  margin-bottom: 0.3rem;
+}
+
+.legibility-bad .bad-ad-cta {
+  display: inline-block;
+  margin-top: 0.3rem;
+  padding: 0.25rem 0.6rem;
+  background: #ff0000;
+  color: #fff;
+  border-radius: 3px;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  animation: cta-pulse 0.6s ease-in-out infinite;
+}
+
+@keyframes cta-pulse {
+  0%, 100% { transform: scale(1); background: #ff0000; }
+  50% { transform: scale(1.15); background: #ff4400; box-shadow: 0 0 16px rgba(255, 0, 0, 0.8); }
+}
+
+/* Hide side ads when no space beside content */
+@media (max-width: 1200px) {
+  .bad-side-ad {
+    display: none;
+  }
+}

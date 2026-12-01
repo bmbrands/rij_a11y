@@ -1,0 +1,121 @@
+.keyboard-bad .bad-button-group {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin: 1rem 0;
+}
+
+.bad-btn {
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  border: 2px solid #333;
+  border-radius: 6px;
+  cursor: pointer;
+  background: white;
+  display: inline-block;
+  user-select: none;
+}
+
+.bad-btn:hover {
+  opacity: 0.8;
+}
+
+.bad-btn.primary {
+  background: #0066cc;
+  color: white;
+  border-color: #0066cc;
+}
+
+.bad-btn.secondary {
+  background: #f5f5f5;
+  color: #333;
+}
+
+.bad-btn.danger {
+  background: #cc0000;
+  color: white;
+  border-color: #cc0000;
+}
+
+.bad-dropdown-container {
+  position: relative;
+  display: inline-block;
+  margin: 1rem 0;
+}
+
+.bad-dropdown-list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  border: 1px solid #ccc;
+  min-width: 200px;
+  z-index: 10;
+}
+
+.bad-dropdown-item {
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+.bad-dropdown-item:hover {
+  background: #f0f0f0;
+}
+
+.bad-dropdown-item.selected {
+  background: #0066cc;
+  color: white;
+}
+
+.bad-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.bad-modal-dialog {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  max-width: 400px;
+  width: 90%;
+}
+
+.bad-modal-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.bad-form {
+  max-width: 400px;
+  margin: 1rem 0;
+}
+
+.bad-form-group {
+  margin-bottom: 1rem;
+}
+
+.bad-form-group input {
+  width: 100%;
+  padding: 0.5rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.bad-custom-select {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  cursor: pointer;
+  background: white;
+}

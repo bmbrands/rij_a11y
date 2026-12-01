@@ -1,0 +1,302 @@
+.nav-tutorial {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* --- Preview panel --- */
+.nt-preview {
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  background: #fafafa;
+  min-height: 320px;
+  overflow: hidden;
+}
+
+/* Simulated browser chrome */
+.nt-browser-bar {
+  background: #e8e8e8;
+  padding: 0.5rem 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  border-bottom: 1px solid #d0d0d0;
+}
+
+.nt-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ccc;
+}
+
+.nt-dot.red { background: #e74c3c; }
+.nt-dot.yellow { background: #f1c40f; }
+.nt-dot.green { background: #2ecc71; }
+
+.nt-browser-url {
+  flex: 1;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 0.2rem 0.5rem;
+  font-size: 0.75rem;
+  color: #666;
+  margin-left: 0.5rem;
+}
+
+/* Simulated site inside browser */
+.nt-site {
+  padding: 0;
+}
+
+/* --- Navbar styles inside preview --- */
+.nt-navbar {
+  display: flex;
+  align-items: center;
+  padding: 0 1rem;
+  min-height: 44px;
+  font-size: 0.85rem;
+}
+
+.nt-navbar .nt-logo {
+  font-weight: 700;
+  margin-right: auto;
+  font-size: 0.95rem;
+}
+
+.nt-navbar .nt-links {
+  display: flex;
+  gap: 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nt-navbar .nt-link,
+.nt-navbar .nt-links a,
+.nt-navbar .nt-links span {
+  padding: 0.5rem 0.75rem;
+  text-decoration: none;
+  font-size: 0.85rem;
+  cursor: pointer;
+  display: inline-block;
+}
+
+/* Page body content */
+.nt-page-body {
+  padding: 1.2rem 1rem;
+  font-size: 0.85rem;
+  color: #555;
+  line-height: 1.5;
+}
+
+.nt-page-body h2 {
+  font-size: 1rem;
+  margin: 0 0 0.5rem;
+  color: #333;
+}
+
+/* Skip link */
+.nt-skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: #0066cc;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  z-index: 10;
+  border-radius: 0 0 4px 0;
+  text-decoration: none;
+}
+
+.nt-skip-link:focus {
+  left: 0;
+}
+
+/* Hamburger button */
+.nt-hamburger {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.3rem;
+  cursor: pointer;
+  padding: 0.3rem;
+  line-height: 1;
+}
+
+/* Step-specific styles */
+
+/* Step 1 — div soup, dark bg, no keyboard affordance */
+.nt-step1 .nt-navbar {
+  background: #333;
+  color: #fff;
+}
+
+.nt-step1 .nt-link {
+  color: #ccc;
+}
+
+.nt-step1 .nt-link:hover {
+  color: #fff;
+}
+
+.nt-step1 .nt-link:focus,
+.nt-step1 .nt-link:active {
+  outline: none;
+}
+
+/* Step 2 — semantic, still basic */
+.nt-step2 .nt-navbar {
+  background: #1a1a2e;
+  color: #fff;
+}
+
+.nt-step2 .nt-links a {
+  color: #c8c8ff;
+  text-decoration: none;
+}
+
+.nt-step2 .nt-links a:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+/* Step 3 — aria-current highlight */
+.nt-step3 .nt-navbar {
+  background: #1a1a2e;
+  color: #fff;
+}
+
+.nt-step3 .nt-links a {
+  color: #c8c8ff;
+  text-decoration: none;
+}
+
+.nt-step3 .nt-links a:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+.nt-step3 .nt-links a[aria-current="page"] {
+  color: #fff;
+  border-bottom: 3px solid #66aaff;
+  font-weight: 700;
+}
+
+/* Step 4 — skip link visible */
+.nt-step4 .nt-navbar {
+  background: #1a1a2e;
+  color: #fff;
+}
+
+.nt-step4 .nt-links a {
+  color: #c8c8ff;
+  text-decoration: none;
+}
+
+.nt-step4 .nt-links a:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+.nt-step4 .nt-links a[aria-current="page"] {
+  color: #fff;
+  border-bottom: 3px solid #66aaff;
+  font-weight: 700;
+}
+
+.nt-step4 .nt-links a:focus {
+  outline: 2px solid #66aaff;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Step 5 — mobile menu */
+.nt-step5 .nt-navbar {
+  background: #1a1a2e;
+  color: #fff;
+  flex-wrap: wrap;
+}
+
+.nt-step5 .nt-hamburger {
+  display: block;
+  color: #fff;
+}
+
+.nt-step5 .nt-links {
+  display: none;
+  flex-direction: column;
+  width: 100%;
+  background: #16213e;
+  border-top: 1px solid #333;
+}
+
+.nt-step5 .nt-links.open {
+  display: flex;
+}
+
+.nt-step5 .nt-links a {
+  color: #c8c8ff;
+  text-decoration: none;
+  padding: 0.6rem 1rem;
+}
+
+.nt-step5 .nt-links a:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.nt-step5 .nt-links a[aria-current="page"] {
+  color: #fff;
+  border-left: 3px solid #66aaff;
+  font-weight: 700;
+}
+
+.nt-step5 .nt-links a:focus {
+  outline: 2px solid #66aaff;
+  outline-offset: 2px;
+}
+
+/* Step 6 — full a11y + focus ring on everything */
+.nt-step6 .nt-navbar {
+  background: #1a1a2e;
+  color: #fff;
+}
+
+.nt-step6 .nt-links a {
+  color: #c8c8ff;
+  text-decoration: none;
+}
+
+.nt-step6 .nt-links a:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+.nt-step6 .nt-links a[aria-current="page"] {
+  color: #fff;
+  border-bottom: 3px solid #66aaff;
+  font-weight: 700;
+}
+
+.nt-step6 .nt-links a:focus {
+  outline: 2px solid #66aaff;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.nt-step6 .nt-focus-trap-demo {
+  border: 2px dashed #66aaff;
+  border-radius: 6px;
+  padding: 0.6rem 0.8rem;
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  color: #0066cc;
+  background: #eef5ff;
+}

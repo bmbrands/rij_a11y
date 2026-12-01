@@ -1,0 +1,17 @@
+.extra-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.extra-page h1 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.extra-video {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  background: #000;
+}

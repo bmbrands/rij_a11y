@@ -1,0 +1,19 @@
+.images-bad .bad-img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0.5rem 0;
+}
+
+.images-bad .bad-img.clickable {
+  cursor: pointer;
+}
+
+.images-bad .bad-text-image {
+  margin: 0.5rem 0;
+}
+
+.images-bad .bad-text-image svg {
+  max-width: 100%;
+  height: auto;
+}

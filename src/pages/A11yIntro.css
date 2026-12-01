@@ -1,0 +1,286 @@
+.a11y-intro {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+/* === A11Y = Accessibility uitleg === */
+.a11y-explain {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+  flex-wrap: wrap;
+}
+
+.a11y-word {
+  font-size: 4rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: #1a1a2e;
+}
+
+.a11y-letter {
+  color: #1a1a2e;
+}
+
+.a11y-number {
+  color: #0066cc;
+}
+
+.a11y-equals {
+  font-size: 3rem;
+  font-weight: 300;
+  color: #888;
+}
+
+.a11y-full-word {
+  display: flex;
+  align-items: center;
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #1a1a2e;
+  position: relative;
+}
+
+.a11y-char {
+  color: #1a1a2e;
+}
+
+.a11y-middle {
+  color: #0066cc;
+  position: relative;
+  display: inline-block;
+}
+
+.a11y-brace-group {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: none;
+}
+
+.a11y-full-word {
+  position: relative;
+  margin-bottom: 4rem;
+}
+
+.a11y-brace-svg {
+  width: 100%;
+  height: 24px;
+  display: block;
+}
+
+.a11y-count {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #0066cc;
+  white-space: nowrap;
+  margin-top: 0.2rem;
+}
+
+/* === Cirkel met 4 aspecten === */
+.a11y-aspects {
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+.a11y-aspects h2 {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  color: #1a1a2e;
+}
+
+.a11y-circle {
+  position: relative;
+  width: 340px;
+  height: 340px;
+  margin: 0 auto;
+}
+
+.a11y-circle-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background: #0066cc;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 102, 204, 0.3);
+}
+
+.a11y-aspect {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.a11y-aspect-icon {
+  font-size: 2.4rem;
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f0f4f8;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.a11y-aspect-label {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #1a1a2e;
+}
+
+.a11y-aspect-top {
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.a11y-aspect-right {
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+}
+
+.a11y-aspect-bottom {
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.a11y-aspect-left {
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+}
+
+/* === Leerdoel + Betere code === */
+.a11y-goals-row {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.a11y-goal-block {
+  flex: 1 1 300px;
+  max-width: 400px;
+  background: #f0f4f8;
+  border-radius: 12px;
+  padding: 1.5rem 2rem;
+}
+
+.a11y-goal-block h2 {
+  font-size: 1.3rem;
+  margin: 0 0 1rem;
+  color: #1a1a2e;
+}
+
+.a11y-goal-block ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.a11y-goal-block li {
+  padding: 0.5rem 0;
+  font-size: 1.05rem;
+  border-bottom: 1px solid #dce3eb;
+}
+
+.a11y-goal-block li:last-child {
+  border-bottom: none;
+}
+
+.a11y-goal-block li::before {
+  content: '✓ ';
+  color: #0066cc;
+  font-weight: 700;
+}
+
+.a11y-arrow-li {
+  position: relative;
+}
+
+.a11y-big-arrow {
+  position: absolute;
+  right: -3.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 2.5rem;
+  color: #0066cc;
+  line-height: 1;
+}
+
+/* === QR Code === */
+.a11y-qr-section {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.a11y-qr-section h2 {
+  font-size: 1.5rem;
+  color: #1a1a2e;
+  margin-bottom: 1.5rem;
+}
+
+.a11y-qr-card {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  background: #fff;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.a11y-qr-url {
+  margin-top: 1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #0066cc;
+}
+
+@media (max-width: 600px) {
+  .a11y-word {
+    font-size: 2.5rem;
+  }
+  .a11y-full-word {
+    font-size: 1.8rem;
+  }
+  .a11y-equals {
+    font-size: 2rem;
+  }
+  .a11y-circle {
+    width: 280px;
+    height: 280px;
+  }
+  .a11y-circle-center {
+    width: 120px;
+    height: 120px;
+    font-size: 0.8rem;
+  }
+  .a11y-aspect-icon {
+    font-size: 1.8rem;
+    width: 50px;
+    height: 50px;
+  }
+}
